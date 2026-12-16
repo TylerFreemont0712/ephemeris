@@ -1,0 +1,124 @@
+# The real solar system, J2000 ecliptic frame, SI units.
+#
+# Planets ride Keplerian "rails" using the mean elements of Standish (JPL, valid 1800–2050)
+# at epoch J2000, converted to (a, e, i, Ω, ω, M0). Bodies must be listed after their parent.
+# Vessels feel the gravity of *every* body (see crates/eph-sim/src/gravity.rs).
+
+[[body]]
+name = "Sun"
+gm = 1.32712440018e20
+radius = 6.957e8
+rotation_period = 2192832.0
+axial_tilt_deg = 7.25
+style = "star"
+color = [1.0, 0.95, 0.85]
+
+[[body]]
+name = "Mercury"
+parent = "Sun"
+gm = 2.2032e13
+radius = 2.4397e6
+rotation_period = 5067032.0
+axial_tilt_deg = 0.03
+style = "rocky"
+color = [0.55, 0.52, 0.5]
+orbit = { a_au = 0.38709927, e = 0.20563593, i_deg = 7.00497902, lan_deg = 48.33076593, argp_deg = 29.12703035, m0_deg = 174.79252722 }
+
+[[body]]
+name = "Venus"
+parent = "Sun"
+gm = 3.24859e14
+radius = 6.0518e6
+rotation_period = -20997360.0
+axial_tilt_deg = 2.64
+style = "cloudy"
+color = [0.92, 0.85, 0.65]
+orbit = { a_au = 0.72333566, e = 0.00677672, i_deg = 3.39467605, lan_deg = 76.67984255, argp_deg = 54.92262463, m0_deg = 50.37663232 }
+# Venus: CO2, ~9.2 MPa at the surface. Exponential placeholder until it gets a proper table.
+atmosphere = { model = "exponential", surface_pressure = 9.2e6, scale_height = 15900.0, temperature = 737.0, molar_mass = 0.04345, gamma = 1.29, top = 250000.0 }
+
+[[body]]
+name = "Earth"
+parent = "Sun"
+gm = 3.986004418e14
+radius = 6.371e6
+j2 = 1.08262668e-3
+j2_radius = 6.378137e6
+rotation_period = 86164.0905
+axial_tilt_deg = 23.4393
+rotation_at_epoch_deg = 280.46
+style = "earth"
+color = [0.25, 0.45, 0.85]
+orbit = { a_au = 1.00000261, e = 0.01671123, i_deg = 0.0, lan_deg = 0.0, argp_deg = 102.93768193, m0_deg = -2.47311027 }
+atmosphere = { model = "us1976" }
+
+[[body]]
+name = "Moon"
+parent = "Earth"
+gm = 4.9028e12
+radius = 1.7374e6
+j2 = 2.03e-4
+rotation_period = 2360591.5
+axial_tilt_deg = 1.54
+style = "moon"
+color = [0.62, 0.61, 0.6]
+orbit = { a_m = 3.84399e8, e = 0.0549, i_deg = 5.145, lan_deg = 125.08, argp_deg = 318.15, m0_deg = 135.27 }
+
+[[body]]
+name = "Mars"
+parent = "Sun"
+gm = 4.282837e13
+radius = 3.3895e6
+j2 = 1.96045e-3
+rotation_period = 88642.66
+axial_tilt_deg = 25.19
+style = "mars"
+color = [0.76, 0.42, 0.26]
+orbit = { a_au = 1.52371034, e = 0.09339410, i_deg = 1.84969142, lan_deg = 49.55953891, argp_deg = -73.5031685, m0_deg = 19.39019754 }
+atmosphere = { model = "exponential", surface_pressure = 610.0, scale_height = 11100.0, temperature = 210.0, molar_mass = 0.04334, gamma = 1.29, top = 125000.0 }
+
+[[body]]
+name = "Jupiter"
+parent = "Sun"
+gm = 1.26686534e17
+radius = 6.9911e7
+j2 = 1.4736e-2
+rotation_period = 35730.0
+axial_tilt_deg = 3.13
+style = "gas"
+color = [0.82, 0.72, 0.58]
+orbit = { a_au = 5.20288700, e = 0.04838624, i_deg = 1.30439695, lan_deg = 100.47390909, argp_deg = -85.74542926, m0_deg = 19.66796068 }
+
+[[body]]
+name = "Saturn"
+parent = "Sun"
+gm = 3.7931187e16
+radius = 5.8232e7
+j2 = 1.6298e-2
+rotation_period = 38362.0
+axial_tilt_deg = 26.73
+style = "gas"
+color = [0.88, 0.8, 0.6]
+orbit = { a_au = 9.53667594, e = 0.05386179, i_deg = 2.48599187, lan_deg = 113.66242448, argp_deg = -21.06354617, m0_deg = -42.64463408 }
+
+[[body]]
+name = "Uranus"
+parent = "Sun"
+gm = 5.793939e15
+radius = 2.5362e7
+rotation_period = -62064.0
+axial_tilt_deg = 97.77
+style = "ice"
+color = [0.6, 0.82, 0.88]
+orbit = { a_au = 19.18916464, e = 0.04725744, i_deg = 0.77263783, lan_deg = 74.01692503, argp_deg = 96.93735127, m0_deg = 142.28382821 }
+
+[[body]]
+name = "Neptune"
+parent = "Sun"
+gm = 6.836529e15
+radius = 2.4622e7
+rotation_period = 57996.0
+axial_tilt_deg = 28.32
+style = "ice"
+color = [0.32, 0.45, 0.9]
+orbit = { a_au = 30.06992276, e = 0.00859048, i_deg = 1.77004347, lan_deg = 131.78422574, argp_deg = -86.81946347, m0_deg = -100.08479196 }

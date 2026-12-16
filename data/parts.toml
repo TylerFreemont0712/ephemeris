@@ -1,0 +1,106 @@
+# Part library. Units: m, kg, N, s, K. See crates/eph-sim/src/parts.rs for every field.
+# Masses and performance are in the range of real hardware (kerosene/LOX first stage,
+# vacuum-optimised upper stage, small crew capsule) but the parts themselves are generic.
+
+[[part]]
+id = "chute_mk1"
+name = "Main parachute"
+kind = "parachute"
+length = 0.6
+radius_top = 0.35
+radius_bottom = 0.5
+dry_mass = 180.0
+color = [0.85, 0.85, 0.82]
+aero = { nose_cd = 0.45, tail_cd = 0.9, nose_radius = 0.5, cross_cd = 1.0 }
+thermal = { max_temp = 1500.0, heat_capacity = 1000.0 }
+parachute = { area = 450.0, cd = 1.4, max_deploy_speed = 230.0 }
+crash_tolerance = 10.0
+
+[[part]]
+id = "capsule_mk1"
+name = "Capsule (3 crew)"
+kind = "command"
+length = 2.6
+radius_top = 0.5
+radius_bottom = 1.5
+dry_mass = 2850.0
+color = [0.78, 0.8, 0.84]
+reaction_torque = 6000.0
+# Blunt heat shield on the bottom: high drag tail-first, large effective nose radius.
+aero = { nose_cd = 0.5, tail_cd = 1.3, nose_radius = 3.0, cross_cd = 1.1 }
+thermal = { max_temp = 2400.0, heat_capacity = 1250.0, skin_mass = 260.0, emissivity = 0.85, ablator_mass = 180.0, ablation_temp = 1100.0, ablation_heat = 3.0e7 }
+crash_tolerance = 12.0
+
+[[part]]
+id = "decoupler_3m"
+name = "Capsule separator"
+kind = "decoupler"
+length = 0.3
+radius_top = 1.5
+radius_bottom = 1.5
+dry_mass = 120.0
+color = [0.3, 0.3, 0.32]
+
+[[part]]
+id = "tank_s2"
+name = "Upper-stage tank (24 t)"
+kind = "tank"
+length = 4.2
+radius_top = 1.5
+radius_bottom = 1.5
+dry_mass = 1500.0
+color = [0.92, 0.92, 0.9]
+tank = { propellant = 24000.0 }
+
+[[part]]
+id = "engine_vac_160"
+name = "Vacuum engine (160 kN)"
+kind = "engine"
+length = 2.0
+radius_top = 0.8
+radius_bottom = 1.2
+dry_mass = 600.0
+color = [0.35, 0.33, 0.32]
+engine = { thrust_vac = 160000.0, isp_vac = 348.0, isp_sl = 120.0, min_throttle = 0.5, gimbal_deg = 4.0, ignitions = 3 }
+thermal = { max_temp = 2000.0 }
+
+[[part]]
+id = "interstage_3m"
+name = "Interstage"
+kind = "decoupler"
+length = 1.6
+radius_top = 1.5
+radius_bottom = 1.5
+dry_mass = 420.0
+color = [0.18, 0.18, 0.2]
+
+[[part]]
+id = "tank_s1"
+name = "First-stage tank (120 t)"
+kind = "tank"
+length = 17.0
+radius_top = 1.5
+radius_bottom = 1.5
+dry_mass = 7000.0
+color = [0.95, 0.95, 0.95]
+tank = { propellant = 120000.0 }
+
+[[part]]
+id = "engine_s1_x3"
+name = "Booster engines (3 x 700 kN)"
+kind = "engine"
+length = 2.5
+radius_top = 1.5
+radius_bottom = 1.6
+dry_mass = 2500.0
+color = [0.3, 0.3, 0.3]
+engine = { thrust_vac = 2316000.0, isp_vac = 311.0, isp_sl = 282.0, min_throttle = 0.6, gimbal_deg = 5.0, ignitions = 1, roll_control = true }
+thermal = { max_temp = 2000.0 }
+
+[[part]]
+id = "fins_s1"
+name = "Base fins (x4)"
+kind = "fins"
+dry_mass = 400.0
+color = [0.25, 0.25, 0.28]
+fins = { area = 6.0, cn_alpha = 3.0, span = 1.4, chord = 2.4 }

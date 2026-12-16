@@ -1,0 +1,20 @@
+# The Pathfinder upper stage and capsule on their own — for orbital scenarios.
+name = "Pathfinder (upper stage)"
+
+[[part]]
+id = "chute_mk1"
+stage = 0
+
+[[part]]
+id = "capsule_mk1"
+
+[[part]]
+id = "decoupler_3m"
+stage = 1
+
+[[part]]
+id = "tank_s2"
+
+[[part]]
+id = "engine_vac_160"
+stage = 2

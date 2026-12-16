@@ -1,0 +1,10 @@
+name = "Low Earth orbit"
+description = "Upper stage and capsule in a 250 km circular orbit. Practise burns, then bring the crew home."
+craft = "pathfinder_upper.toml"
+time = 10800.0
+
+[start]
+type = "orbit"
+body = "Earth"
+altitude = 250000.0
+inclination_deg = 28.6

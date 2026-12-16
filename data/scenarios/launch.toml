@@ -1,0 +1,17 @@
+name = "Launch from the Cape"
+description = "Pathfinder on the pad at Cape Canaveral, mid-morning. Get the capsule to orbit — and home."
+craft = "pathfinder.toml"
+# Seconds after J2000 (2000-01-01 12:00 TT): 3 h later is ~09:40 local time at the Cape.
+time = 10800.0
+
+[start]
+type = "pad"
+body = "Earth"
+latitude_deg = 28.6080
+longitude_deg = -80.6043
+heading_deg = 90.0
+
+[weather]
+seed = 7
+gustiness = 0.6
+jet_strength = 40.0

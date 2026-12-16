@@ -1,0 +1,7 @@
+/target
+*.png
+!docs/images/*.png
+!assets/**/*.png
+*.blend1
+.DS_Store
+.claude/settings.local.json

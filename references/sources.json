@@ -1,0 +1,1271 @@
+[
+ {
+  "path": "asteroids-comets/arrokoth.jpg",
+  "caption": "Arrokoth contact binary (Kuiper belt), New Horizons",
+  "size": "1600x1120",
+  "source": "https://commons.wikimedia.org/wiki/File:UltimaThule_CA06_color_20190516.png",
+  "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Roman Tkachenko.",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "asteroids-comets/bennu.jpg",
+  "caption": "Bennu rubble pile, OSIRIS-REx",
+  "size": "1600x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:Bennu_mosaic_OSIRIS-REx_(square).png",
+  "author": "NASA/Goddard/University of Arizona",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "asteroids-comets/ceres.jpg",
+  "caption": "Ceres, Dawn",
+  "size": "852x836",
+  "source": "https://commons.wikimedia.org/wiki/File:Ceres_-_RC3_-_Haulani_Crater_(22381131691)_(cropped).jpg",
+  "author": "Justin Cowart",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "asteroids-comets/comet-67p.jpg",
+  "caption": "Comet 67P, Rosetta NavCam",
+  "size": "1600x1273",
+  "source": "https://commons.wikimedia.org/wiki/File:Comet_67P_on_19_September_2014_NavCam_mosaic.jpg",
+  "author": "ESA/Rosetta/NAVCAM, CC BY-SA IGO 3.0",
+  "license": "CC BY-SA 3.0 igo",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en"
+ },
+ {
+  "path": "asteroids-comets/didymos-dimorphos.jpg",
+  "caption": "Didymos and Dimorphos binary, DART",
+  "size": "831x574",
+  "source": "https://commons.wikimedia.org/wiki/File:Dimorphos_and_Didymos_as_seen_by_DARTMission.png",
+  "author": "NASA/JH-APL/Roman Tkachenko",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "asteroids-comets/dimorphos.jpg",
+  "caption": "Dimorphos boulder field, DART",
+  "size": "1600x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:Stacked_image_of_Dimorphos_true_orientation.jpg",
+  "author": "Eydeet, using DART's satellite imagery by NASA",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "asteroids-comets/eros.jpg",
+  "caption": "433 Eros, NEAR Shoemaker",
+  "size": "760x838",
+  "source": "https://commons.wikimedia.org/wiki/File:Eros_-_PIA02923_(color).jpg",
+  "author": "NASA/JPL/JHUAPL (color version published at Planetary Society)",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "asteroids-comets/gaspra.jpg",
+  "caption": "951 Gaspra, Galileo",
+  "size": "1000x880",
+  "source": "https://commons.wikimedia.org/wiki/File:951_Gaspra.jpg",
+  "author": "NASA",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "asteroids-comets/ida-dactyl.jpg",
+  "caption": "243 Ida and its moon Dactyl, Galileo",
+  "size": "1600x997",
+  "source": "https://commons.wikimedia.org/wiki/File:243_Ida_large.jpg",
+  "author": "NASA/JPL",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "asteroids-comets/itokawa.jpg",
+  "caption": "Itokawa, Hayabusa (peanut-shaped rubble pile)",
+  "size": "1330x1276",
+  "source": "https://commons.wikimedia.org/wiki/File:Asteroid_(25143)_Itokawa_seen_in_close-up_(eso1405b).jpg",
+  "author": "JAXA",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ {
+  "path": "asteroids-comets/lutetia.jpg",
+  "caption": "21 Lutetia, Rosetta",
+  "size": "1512x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:An_image_of_the_strange_asteroid_Lutetia_from_the_ESA_Rosetta_probe.jpg",
+  "author": "Credit: ESA 2010 MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ {
+  "path": "asteroids-comets/mathilde.jpg",
+  "caption": "253 Mathilde, NEAR (very dark, large craters)",
+  "size": "640x397",
+  "source": "https://commons.wikimedia.org/wiki/File:(253)_mathilde.jpg",
+  "author": "NASA",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "asteroids-comets/ryugu.jpg",
+  "caption": "Ryugu surface close-ups during Hayabusa2 touchdown approach (ONC-W1/W2)",
+  "size": "721x1195",
+  "source": "https://commons.wikimedia.org/wiki/File:Images_of_asteroid_Ryugu_from_the_wide_angle_Optical_Navigation_Cameras_(ONC-W1_and_ONC-W2)_via_Hayabusa2.jpg",
+  "author": "JAXA, Chiba Institute of Technology, University of Tokyo, Kochi University, Rikkyo University, Nagoya University, Meiji University, University of Aizu, AIST",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ {
+  "path": "asteroids-comets/vesta.jpg",
+  "caption": "Vesta, Dawn, natural colour",
+  "size": "1220x1220",
+  "source": "https://commons.wikimedia.org/wiki/File:Vesta_in_natural_color.jpg",
+  "author": "NASA / JPL / MPS / DLR / IDA / Björn Jónsson",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/charon.jpg",
+  "caption": "Charon, New Horizons",
+  "size": "1600x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:Charon_in_True_Color_-_High-Res.jpg",
+  "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/earth-limb-atmosphere.jpg",
+  "caption": "Earth limb and atmosphere layers from orbit",
+  "size": "1600x1063",
+  "source": "https://commons.wikimedia.org/wiki/File:Top_of_Atmosphere.jpg",
+  "author": "NASA Earth Observatory",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/earth-limb-blue.jpg",
+  "caption": "Thin blue atmosphere and Moon from the ISS",
+  "size": "1600x1065",
+  "source": "https://commons.wikimedia.org/wiki/File:ISS-51_Moon,_Earth%27s_limb_and_the_thin_blue_atmosphere.jpg",
+  "author": "NASA",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/earth-limb-twilight.jpg",
+  "caption": "Earth limb at twilight, Gemini",
+  "size": "1600x1573",
+  "source": "https://commons.wikimedia.org/wiki/File:S65-34771_Earth%27s_limb_and_atmosphere_at_twilight.jpg",
+  "author": "NASA",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/earth.jpg",
+  "caption": "Earth, the Blue Marble, Apollo 17",
+  "size": "1599x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+  "author": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/jupiter-cassini.jpg",
+  "caption": "Jupiter, true colour",
+  "size": "1117x1080",
+  "source": "https://commons.wikimedia.org/wiki/File:Jupiter_in_true_color.jpg",
+  "author": "NASA",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/jupiter.jpg",
+  "caption": "Jupiter, Hubble 2014",
+  "size": "940x940",
+  "source": "https://commons.wikimedia.org/wiki/File:Jupiter_and_its_shrunken_Great_Red_Spot.jpg",
+  "author": "NASA, ESA, and A. Simon (Goddard Space Flight Center)",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/maps/earth-day.jpg",
+  "caption": "Earth day map with topography and bathymetry (equirectangular)",
+  "size": "2048x1024",
+  "source": "https://commons.wikimedia.org/wiki/File:Blue_Marble_Next_Generation_%2B_topography_%2B_bathymetry.jpg",
+  "author": "Reto Stöckli, NASA Earth Observatory, modified by NordNordWest",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/maps/earth-night-lights.jpg",
+  "caption": "Earth city lights at night (equirectangular)",
+  "size": "2048x1024",
+  "source": "https://commons.wikimedia.org/wiki/File:Earth%27s_City_Lights_by_DMSP,_1994-1995_(large).jpg",
+  "author": "Data: Marc Imhoff/NASA GSFC, Christopher Elvidge/NOAA NGDC; Image: Craig Mayhew and Robert Simmon/NASA GSFC",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/maps/jupiter.jpg",
+  "caption": "Jupiter cylindrical map, Cassini",
+  "size": "2048x1024",
+  "source": "https://commons.wikimedia.org/wiki/File:Jupiter_Cylindrical_Map_-_Dec_2000_PIA07782.jpg",
+  "author": "NASA/JPL/Space Science Institute",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/maps/mars-topography.jpg",
+  "caption": "Mars topography, MOLA (colour = height)",
+  "size": "2048x923",
+  "source": "https://commons.wikimedia.org/wiki/File:Mars_topography_(MOLA_dataset)_with_poles_HiRes.jpg",
+  "author": "NASA / JPL / USGS",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/maps/mercury.jpg",
+  "caption": "Mercury global enhanced-colour mosaic (equirectangular)",
+  "size": "2048x1024",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercury_MESSENGER_MDIS_Basemap_EnhancedColor_Mosaic_Global_32ppd.jpg",
+  "author": "Johns Hopkins Applied Physics Laboratory, Applied Coherent Technology Corporation",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/maps/milky-way.jpg",
+  "caption": "Whole-sky Milky Way panorama (equirectangular skybox reference)",
+  "size": "2048x1024",
+  "source": "https://commons.wikimedia.org/wiki/File:ESO_-_Milky_Way.jpg",
+  "author": "ESO/S. Brunier",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ {
+  "path": "solar-system/maps/pluto.jpg",
+  "caption": "Pluto colour map, New Horizons",
+  "size": "2048x1024",
+  "source": "https://commons.wikimedia.org/wiki/File:Pluto_color_mapmosaic.jpg",
+  "author": "NASA / Johns Hopkins University Applied Physics Laboratory / Southwest Research Institute",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/mars-valles-marineris.jpg",
+  "caption": "Mars, Valles Marineris hemisphere, Viking",
+  "size": "1552x1552",
+  "source": "https://commons.wikimedia.org/wiki/File:Mars_Valles_Marineris.jpeg",
+  "author": "NASA / USGS (see PIA04304 catalog page)",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/mars.jpg",
+  "caption": "Mars, Rosetta OSIRIS, true colour",
+  "size": "1600x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:OSIRIS_Mars_true_color.jpg",
+  "author": "ESA & MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA, CC BY-SA 3.0 IGO",
+  "license": "CC BY-SA 3.0 igo",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en"
+ },
+ {
+  "path": "solar-system/mercury-enhanced-color.jpg",
+  "caption": "Mercury, MESSENGER, enhanced colour (shows terrain units)",
+  "size": "1600x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07-edit1.jpg",
+  "author": "National Aeronautics and Space Administration/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/mercury.jpg",
+  "caption": "Mercury, MESSENGER, true colour",
+  "size": "1040x1040",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg",
+  "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State University/Carnegie Institution of Washington",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/moon-farside.jpg",
+  "caption": "Moon far side, LRO mosaic",
+  "size": "1600x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:Moon_farside_LRO_5000.jpg",
+  "author": "NASA",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/moon-nearside.jpg",
+  "caption": "Moon near side, LRO mosaic",
+  "size": "1600x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:Moon_nearside_LRO_5000.jpg",
+  "author": "NASA/GSFC/Arizona State University",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/moon-orientale.jpg",
+  "caption": "Moon, Mare Orientale basin, LROC WAC",
+  "size": "1500x1500",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Moon_showing_Mare_Orientale_(LROC_WAC_orthographic_projection).jpg",
+  "author": "NASA",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/moons/callisto.jpg",
+  "caption": "Callisto, Galileo",
+  "size": "740x753",
+  "source": "https://commons.wikimedia.org/wiki/File:Callisto.jpg",
+  "author": "NASA/JPL/DLR(German Aerospace Center)",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/moons/deimos.jpg",
+  "caption": "Deimos, MRO HiRISE",
+  "size": "592x592",
+  "source": "https://commons.wikimedia.org/wiki/File:Deimos-MRO.jpg",
+  "author": "NASA/JPL-caltech/University of Arizona",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/moons/enceladus.jpg",
+  "caption": "Enceladus, Cassini",
+  "size": "1020x1020",
+  "source": "https://commons.wikimedia.org/wiki/File:PIA17202_-_Approaching_Enceladus.jpg",
+  "author": "National Aeronautics and Space Administration (NASA) / Jet Propulsion Laboratory (JPL)",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/moons/europa.jpg",
+  "caption": "Europa, Galileo",
+  "size": "1100x1100",
+  "source": "https://commons.wikimedia.org/wiki/File:Europa-moon-with-margins.jpg",
+  "author": "NASA/JPL/DLR",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/moons/ganymede.jpg",
+  "caption": "Ganymede, Juno",
+  "size": "1600x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:Ganymede_-_Perijove_34_Composite.png",
+  "author": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ {
+  "path": "solar-system/moons/io.jpg",
+  "caption": "Io, Galileo, true colour",
+  "size": "1600x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:Io_highest_resolution_true_color.jpg",
+  "author": "NASA / JPL / University of Arizona",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/moons/phobos.jpg",
+  "caption": "Phobos, MRO HiRISE",
+  "size": "1600x1508",
+  "source": "https://commons.wikimedia.org/wiki/File:Phobos_colour_2008.jpg",
+  "author": "NASA / JPL-Caltech / University of Arizona",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/moons/titan.jpg",
+  "caption": "Titan's haze, Cassini, true colour",
+  "size": "600x600",
+  "source": "https://commons.wikimedia.org/wiki/File:Titan_in_true_color.jpg",
+  "author": "NASA/JPL-Caltech/Space Science Institute",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/moons/triton.jpg",
+  "caption": "Triton, Voyager 2",
+  "size": "1600x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:Triton_moon_mosaic_Voyager_2_(large).jpg",
+  "author": "NASA / Jet Propulsion Lab / U.S. Geological Survey",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/neptune.jpg",
+  "caption": "Neptune, Voyager 2",
+  "size": "1600x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg",
+  "author": "NASA",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/pluto.jpg",
+  "caption": "Pluto, New Horizons, true colour",
+  "size": "1600x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg",
+  "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/saturn-rings.jpg",
+  "caption": "Saturn's ring system, annotated diagram with ring names (Cassini)",
+  "size": "1600x581",
+  "source": "https://commons.wikimedia.org/wiki/File:Saturn%27s_Rings_PIA03550.jpg",
+  "author": "NASA/JPL",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/saturn.jpg",
+  "caption": "Saturn at equinox, Cassini",
+  "size": "1600x774",
+  "source": "https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg",
+  "author": "NASA / JPL / Space Science Institute",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/sun-sdo-composite.jpg",
+  "caption": "Sun, SDO AIA extreme-ultraviolet composite (false colour)",
+  "size": "1600x1528",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg",
+  "author": "NASA/SDO (AIA)",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/sun-visible.jpg",
+  "caption": "Sun in white light, sunspots and limb darkening",
+  "size": "1600x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:Sun_white.jpg",
+  "author": "Geoff Elston",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ {
+  "path": "solar-system/uranus.jpg",
+  "caption": "Uranus, Voyager 2",
+  "size": "1600x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:Uranus2.jpg",
+  "author": "NASA/JPL-Caltech",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/venus-clouds.jpg",
+  "caption": "Venus cloud tops, Mariner 10, true colour",
+  "size": "760x720",
+  "source": "https://commons.wikimedia.org/wiki/File:Venus_Mariner_10_true_color.png",
+  "author": "Omarius257",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "solar-system/venus-radar-surface.jpg",
+  "caption": "Venus surface from Magellan radar (false colour)",
+  "size": "1600x1600",
+  "source": "https://commons.wikimedia.org/wiki/File:Venus_globe.jpg",
+  "author": "NASA/JPL",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "path": "spacecraft/aero-testing/heat-shield-tunnel-model.jpg",
+  "caption": "Entry capsule model in a supersonic tunnel",
+  "size": "1600x1067",
+  "source": "https://images.nasa.gov/details/LRC-2012-01157",
+  "author": "NASA LRC / George Homich",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Test 1875 in Unitary Plan Wind Tunnel (UPWT) HIADS TTPM",
+  "date": "2012-05-09"
+ },
+ {
+  "path": "spacecraft/aero-testing/launch-vehicle-model.jpg",
+  "caption": "Launch vehicle model for supersonic testing",
+  "size": "1600x1064",
+  "source": "https://images.nasa.gov/details/LRC-2014-01135",
+  "author": "NASA LRC / George Homich LAMPS Contract",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "The Unitary Plan Wind Tunnel(UPWT) Test 1891 Space Launch System",
+  "date": "2014-10-15"
+ },
+ {
+  "path": "spacecraft/aero-testing/wind-tunnel-model.jpg",
+  "caption": "Vehicle model in a wind tunnel",
+  "size": "1600x1067",
+  "source": "https://images.nasa.gov/details/DSC09386",
+  "author": "NASA HQ / JAXA",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "X-59 Model Tested in Japanese Supersonic Wind Tunnel",
+  "date": "2025-07-11"
+ },
+ {
+  "path": "spacecraft/aero-testing/wind-tunnel-test-section.jpg",
+  "caption": "Large wind tunnel test section",
+  "size": "1600x1598",
+  "source": "https://images.nasa.gov/details/A71-8290",
+  "author": "NASA ARC / Shaw",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "A71-8290. Swept Augmentor Wing Model Being Installed Into The Test Section Of The Ames 40 X 80 Foot Wind Tunnel.",
+  "date": "1997-06-25"
+ },
+ {
+  "path": "spacecraft/aircraft/b52-x43-launch-aircraft.jpg",
+  "caption": "B-52 carrier aircraft with the X-43A stack",
+  "size": "1600x1083",
+  "source": "https://images.nasa.gov/details/EC04-0092-43",
+  "author": "NASA AFRC / NASA/Jim Ross",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "NASA's B-52B aircraft over the Dryden Flight Research Center after the successful launch of the second X-43A hypersonic research vehicle",
+  "date": "2004-03-27"
+ },
+ {
+  "path": "spacecraft/aircraft/shuttle-landing-drag-chute.jpg",
+  "caption": "Orbiter landing with drag chute",
+  "size": "1600x1600",
+  "source": "https://images.nasa.gov/details/s49-s-301",
+  "author": "NASA JSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "STS-49 Endeavour, OV-105, drag chute deployment during landing at EAFB, Calif",
+  "date": "1992-05-16"
+ },
+ {
+  "path": "spacecraft/aircraft/x15.jpg",
+  "caption": "X-15 rocket plane on the lakebed",
+  "size": "1600x1598",
+  "source": "https://images.nasa.gov/details/EC67-1652",
+  "author": "NASA AFRC / NASA",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Air Force pilot Mike Adam poses with X-15 flown with NASA",
+  "date": "1967-03-22"
+ },
+ {
+  "path": "spacecraft/capsules/apollo-cm-facility.jpg",
+  "caption": "Apollo command module in processing",
+  "size": "1305x1600",
+  "source": "https://images.nasa.gov/details/S66-53655",
+  "author": "NASA JSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "COMMAND MODULE - APOLLO-SPACECRAFT (A/S) - NORTH AMERICAN AVIATION (NAA), CA",
+  "date": "1966-08-24"
+ },
+ {
+  "path": "spacecraft/capsules/apollo-cm-splashdown.jpg",
+  "caption": "Apollo command module after splashdown",
+  "size": "1600x1046",
+  "source": "https://images.nasa.gov/details/S66-22690",
+  "author": "NASA JSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Frogmen on Apollo command module boilerplate flotation collar during recovery",
+  "date": "1966-02-22"
+ },
+ {
+  "path": "spacecraft/capsules/apollo-csm-orbit.jpg",
+  "caption": "Apollo command and service module over Earth",
+  "size": "1600x1600",
+  "source": "https://images.nasa.gov/details/as09-24-3657",
+  "author": "NASA JSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Apollo 9 Mission image - Command Module",
+  "date": "1969-03-03"
+ },
+ {
+  "path": "spacecraft/capsules/crew-dragon-approach.jpg",
+  "caption": "Dragon approaching the ISS docking port",
+  "size": "1600x898",
+  "source": "https://images.nasa.gov/details/iss064e004637",
+  "author": "NASA JSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "SpaceX Crew-1 on approach to the ISS",
+  "date": "2020-11-17"
+ },
+ {
+  "path": "spacecraft/capsules/crew-dragon.jpg",
+  "caption": "Crew Dragon capsule",
+  "size": "1067x1600",
+  "source": "https://images.nasa.gov/details/KSC-20200501-PH-SPX01_0001",
+  "author": "NASA KSC / SpaceX",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "SpaceX Demo-2 Crew Dragon Spacecraft and Trunk After Stacking",
+  "date": "2020-05-01"
+ },
+ {
+  "path": "spacecraft/capsules/gemini-nose.jpg",
+  "caption": "Gemini spacecraft, nose view",
+  "size": "1581x1600",
+  "source": "https://images.nasa.gov/details/s65-63197",
+  "author": "NASA JSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Gemini-Titan (GT)-6 - Gemini 6 of Gemini 7 - Space Photography - Outer Space",
+  "date": "1965-12-15"
+ },
+ {
+  "path": "spacecraft/capsules/gemini-orbit.jpg",
+  "caption": "Gemini spacecraft in orbit",
+  "size": "1572x1600",
+  "source": "https://images.nasa.gov/details/S65-28653",
+  "author": "NASA JSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "GEMINI RENDEZVOUS EVALUATION POD (REP) - ARTIST CONCEPT",
+  "date": "1965-08-01"
+ },
+ {
+  "path": "spacecraft/capsules/mercury-capsule-recovery.jpg",
+  "caption": "Mercury capsule in the water",
+  "size": "1280x1600",
+  "source": "https://images.nasa.gov/details/LRC-1959-B701_P-04073",
+  "author": "NASA LARC / NASA",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Mercury Capsule Flotation Tests",
+  "date": "1959-05-14"
+ },
+ {
+  "path": "spacecraft/capsules/mercury-redstone-launch.jpg",
+  "caption": "Mercury-Redstone launch",
+  "size": "1072x1600",
+  "source": "https://images.nasa.gov/details/6100319",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Mercury Project",
+  "date": "1961-02-24"
+ },
+ {
+  "path": "spacecraft/capsules/orion-pressure-vessel.jpg",
+  "caption": "Orion crew module structure",
+  "size": "1600x1067",
+  "source": "https://images.nasa.gov/details/LRC-2013-00340",
+  "author": "NASA LRC / Sean Smith",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Orion Crew Module KSC Ground Ops Pathfinder",
+  "date": "2010-04-19"
+ },
+ {
+  "path": "spacecraft/capsules/orion-recovery-test.jpg",
+  "caption": "Orion test article with uprighting airbags",
+  "size": "1600x1067",
+  "source": "https://images.nasa.gov/details/LRC-2013-00363",
+  "author": "NASA LRC / David Bowman",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Fit check on the Orion Crew Module at NASA Langley",
+  "date": "2013-06-26"
+ },
+ {
+  "path": "spacecraft/capsules/soyuz-docked-iss.jpg",
+  "caption": "Soyuz docked to the ISS",
+  "size": "1600x1063",
+  "source": "https://images.nasa.gov/details/iss034e042531",
+  "author": "NASA JSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Soyuz and Progress Spacecrafts",
+  "date": "2013-02-09"
+ },
+ {
+  "path": "spacecraft/capsules/soyuz.jpg",
+  "caption": "Soyuz spacecraft",
+  "size": "1041x1600",
+  "source": "https://images.nasa.gov/details/S73-27666",
+  "author": "NASA JSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "View of Soyuz spacecraft which was part of exhibit",
+  "date": "1973-06-08"
+ },
+ {
+  "path": "spacecraft/cockpits/shuttle-flight-deck-window.jpg",
+  "caption": "Shuttle flight deck aft windows",
+  "size": "1600x1048",
+  "source": "https://images.nasa.gov/details/41G-11-027",
+  "author": "NASA JSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Astronaut Kathryn Sullivan using binoculars for magnifed viewing of earth",
+  "date": "1984-10-06"
+ },
+ {
+  "path": "spacecraft/cockpits/shuttle-flight-deck.jpg",
+  "caption": "Space Shuttle flight deck",
+  "size": "1600x1033",
+  "source": "https://images.nasa.gov/details/61c-07-030",
+  "author": "NASA JSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Astronaut Robert Gibson prepares to use motion picture camera",
+  "date": "1986-01-15"
+ },
+ {
+  "path": "spacecraft/engines/apollo-sps-engine.jpg",
+  "caption": "Apollo service module and SPS engine bell in space",
+  "size": "1280x801",
+  "source": "https://images.nasa.gov/details/7010516",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Saturn Apollo Program",
+  "date": "1970-04-01"
+ },
+ {
+  "path": "spacecraft/engines/f1-cluster-aft.jpg",
+  "caption": "Saturn V five-engine cluster, aft view",
+  "size": "1600x1081",
+  "source": "https://images.nasa.gov/details/KSC-2013-3239",
+  "author": "NASA KSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "KSC-2013-3239",
+  "date": "2013-08-09"
+ },
+ {
+  "path": "spacecraft/engines/f1-engine-detail.jpg",
+  "caption": "F-1 engine plumbing and turbopump detail",
+  "size": "1600x1227",
+  "source": "https://images.nasa.gov/details/6862832",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Saturn Apollo Program",
+  "date": "1968-01-01"
+ },
+ {
+  "path": "spacecraft/engines/f1-engine.jpg",
+  "caption": "F-1 engine (Saturn V first stage)",
+  "size": "1024x838",
+  "source": "https://images.nasa.gov/details/9903405",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Saturn Apollo Program",
+  "date": "1964-01-01"
+ },
+ {
+  "path": "spacecraft/engines/f1-engines-lineup.jpg",
+  "caption": "F-1 engines on the shop floor (scale)",
+  "size": "1600x1174",
+  "source": "https://images.nasa.gov/details/6521185",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Saturn Apollo Program",
+  "date": "1965-03-01"
+ },
+ {
+  "path": "spacecraft/engines/ion-thruster-firing.jpg",
+  "caption": "Ion thruster firing in a vacuum chamber",
+  "size": "1600x1280",
+  "source": "https://images.nasa.gov/details/GRC-2006-C-01252",
+  "author": "NASA GRC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "GRC-2006-C-01252",
+  "date": "2002-08-09"
+ },
+ {
+  "path": "spacecraft/engines/ion-thruster.jpg",
+  "caption": "NEXT ion thrusters",
+  "size": "1600x1280",
+  "source": "https://images.nasa.gov/details/GRC-2005-C-00936",
+  "author": "NASA GRC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "GRC-2005-C-00936",
+  "date": "2001-07-04"
+ },
+ {
+  "path": "spacecraft/engines/j2-engine.jpg",
+  "caption": "J-2 upper-stage engine",
+  "size": "1024x777",
+  "source": "https://images.nasa.gov/details/6520308",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Saturn Apollo Program",
+  "date": "1965-03-04"
+ },
+ {
+  "path": "spacecraft/engines/linear-aerospike-firing.jpg",
+  "caption": "Linear aerospike engine test firing",
+  "size": "1600x1259",
+  "source": "https://images.nasa.gov/details/0103149",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Research Technology",
+  "date": "2001-08-06"
+ },
+ {
+  "path": "spacecraft/engines/nozzle-closeup.jpg",
+  "caption": "Engine nozzle close-up",
+  "size": "1600x896",
+  "source": "https://images.nasa.gov/details/KSC-20230116-PH-NAS01_0003",
+  "author": "NASA KSC / NASA",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Artemis II European Service Module",
+  "date": "2023-01-16"
+ },
+ {
+  "path": "spacecraft/engines/rl10-engine.jpg",
+  "caption": "RL10 engine with extended nozzle",
+  "size": "1600x1067",
+  "source": "https://images.nasa.gov/details/KSC-20160812-PH_DNG01_0258",
+  "author": "NASA KSC / NASA/Dimitri Gerondidakis",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Commerical Crew Program (CCP) Astronauts visit Aerojet Rocketdyn",
+  "date": "2016-08-12"
+ },
+ {
+  "path": "spacecraft/engines/rs25-test-firing.jpg",
+  "caption": "RS-25 hot-fire test, Stennis",
+  "size": "1600x1063",
+  "source": "https://images.nasa.gov/details/SSC20210116_GR8427",
+  "author": "NASA SSC / Danny Nowlin",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "SSC20210116_GR8427",
+  "date": "2021-01-16"
+ },
+ {
+  "path": "spacecraft/engines/shuttle-oms-pod.jpg",
+  "caption": "Space Shuttle OMS/RCS pod with engine",
+  "size": "1600x1043",
+  "source": "https://images.nasa.gov/details/KSC-03pd2474",
+  "author": "NASA KSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "KENNEDY SPACE CENTER, FLA. - In the Orbiter Processing Facility, an Orbital Maneuvering System (OMS) pod is removed from  the orbiter Atlantis during routine maintenance.",
+  "date": "2003-08-28"
+ },
+ {
+  "path": "spacecraft/landers/apollo-csm-over-moon.jpg",
+  "caption": "Apollo CSM over the Moon",
+  "size": "1600x1600",
+  "source": "https://images.nasa.gov/details/as17-145-22254",
+  "author": "NASA JSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Apollo 17 Command/Service modules photographed from lunar module in orbit",
+  "date": "1972-12-14"
+ },
+ {
+  "path": "spacecraft/landers/apollo-lm-orbit.jpg",
+  "caption": "Apollo Lunar Module in lunar orbit (legs, RCS quads)",
+  "size": "1600x1600",
+  "source": "https://images.nasa.gov/details/as17-149-22857",
+  "author": "NASA JSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "View of the Lunar Module \"Challenger\" in lunar orbit",
+  "date": "1972-12-14"
+ },
+ {
+  "path": "spacecraft/landers/phoenix-lander.jpg",
+  "caption": "Phoenix lander on Mars (artist's concept): legs and solar arrays",
+  "size": "800x452",
+  "source": "https://images.nasa.gov/details/PIA10760",
+  "author": "NASA JPL / NASA/JPL-Caltech/University of Arizona/Max Planck Institute/SSV",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "How Phoenix Looks Under Itself",
+  "date": "2008-06-04"
+ },
+ {
+  "path": "spacecraft/launch/night-launch-arc.jpg",
+  "caption": "Night launch trajectory arc",
+  "size": "840x1200",
+  "source": "https://images.nasa.gov/details/KSC-20261013-PH-SPX01_0008",
+  "author": "NASA KSC / SpaceX",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "SpaceX CRS-35 Launch",
+  "date": "2026-10-13"
+ },
+ {
+  "path": "spacecraft/launch/plume-high-altitude.jpg",
+  "caption": "Plume expanding at high altitude (twilight 'jellyfish')",
+  "size": "960x1280",
+  "source": "https://images.nasa.gov/details/KSC-20261013-PH-BWW01_0002",
+  "author": "NASA KSC / NASA/Bill White",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "SpaceX CRS-35 Launch",
+  "date": "2026-10-13"
+ },
+ {
+  "path": "spacecraft/launch/plume-in-flight.jpg",
+  "caption": "Exhaust plume in flight",
+  "size": "1278x1600",
+  "source": "https://images.nasa.gov/details/S68-27365",
+  "author": "NASA JSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "F-1 engines of Apollo/Saturn V first stage leave trail of flame after liftoff",
+  "date": "1968-04-04"
+ },
+ {
+  "path": "spacecraft/launch/saturn-v-liftoff.jpg",
+  "caption": "Saturn V liftoff",
+  "size": "1280x1600",
+  "source": "https://images.nasa.gov/details/KSC-67PC-0435",
+  "author": "NASA KSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "KSC-67PC-0435",
+  "date": "1967-11-09"
+ },
+ {
+  "path": "spacecraft/launch/shuttle-on-pad.jpg",
+  "caption": "Space Shuttle stack on the pad",
+  "size": "1161x1600",
+  "source": "https://images.nasa.gov/details/201002060005HQ",
+  "author": "NASA HQ / NASA/Bill Ingalls",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Space Shuttle Endeavour on Launch Pad",
+  "date": "2010-02-06"
+ },
+ {
+  "path": "spacecraft/launch/shuttle-pad-39a.jpg",
+  "caption": "Launch Complex 39A with fixed and rotating service structures",
+  "size": "1600x1067",
+  "source": "https://images.nasa.gov/details/KSC-2014-1721",
+  "author": "NASA KSC / NASA/KSC - DANIEL CASPER (IMCS)",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Latest Overall Look of Pad 39A",
+  "date": "2014-03-11"
+ },
+ {
+  "path": "spacecraft/recovery/apollo-main-chutes.jpg",
+  "caption": "Apollo main parachutes",
+  "size": "1257x1600",
+  "source": "https://images.nasa.gov/details/s71-41999",
+  "author": "NASA JSC / N/A",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "APOLLO COMMAND MODULE (CM) - SAFE TOUCHDOWN - PACIFIC OCEAN",
+  "date": "1971-08-07"
+ },
+ {
+  "path": "spacecraft/recovery/apollo-splashdown-chutes.jpg",
+  "caption": "Apollo splashdown under three mains",
+  "size": "1600x1123",
+  "source": "https://images.nasa.gov/details/s71-43543",
+  "author": "NASA JSC / N/A",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "RECOVERY - APOLLO 15",
+  "date": "1971-08-07"
+ },
+ {
+  "path": "spacecraft/recovery/ldsd-decelerator.jpg",
+  "caption": "Low-density supersonic decelerator test vehicle",
+  "size": "1600x1200",
+  "source": "https://images.nasa.gov/details/PIA18006",
+  "author": "NASA JPL / NASA/JPL-Caltech",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Preparing for a Supersonic Test",
+  "date": "2014-05-16"
+ },
+ {
+  "path": "spacecraft/recovery/supersonic-parachute.jpg",
+  "caption": "Supersonic ringsail parachute",
+  "size": "1600x1085",
+  "source": "https://images.nasa.gov/details/PIA23916",
+  "author": "NASA JPL / NASA/JPL-Caltech/Ames",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Wind Tunnel Testing Perseverance's Parachute",
+  "date": "2020-05-18"
+ },
+ {
+  "path": "spacecraft/stages/apollo-saturn-v-cutaway.jpg",
+  "caption": "Apollo spacecraft cutaway with launch escape tower",
+  "size": "1280x815",
+  "source": "https://images.nasa.gov/details/0100985",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Saturn Apollo Program",
+  "date": "1967-01-01"
+ },
+ {
+  "path": "spacecraft/stages/saturn-v-sic-assembly.jpg",
+  "caption": "S-IC stage in assembly (thrust structure)",
+  "size": "1600x1248",
+  "source": "https://images.nasa.gov/details/6416666",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Saturn Apollo Program",
+  "date": "1964-12-01"
+ },
+ {
+  "path": "spacecraft/stages/saturn-v-sic-engines.jpg",
+  "caption": "Saturn V S-IC first stage with F-1 engines",
+  "size": "1260x1600",
+  "source": "https://images.nasa.gov/details/KSC-68C-7912",
+  "author": "NASA KSC / NASA",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Apollo 10 Saturn V S-IC First Stage",
+  "date": "1968-12-03"
+ },
+ {
+  "path": "spacecraft/stages/saturn-v-sii-cutaway.jpg",
+  "caption": "S-II second stage cutaway diagram",
+  "size": "960x726",
+  "source": "https://images.nasa.gov/details/9801810",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Saturn Apollo Program",
+  "date": "1967-01-01"
+ },
+ {
+  "path": "spacecraft/stages/saturn-v-sii-transport.jpg",
+  "caption": "S-II stage on transporter (scale, J-2 cluster)",
+  "size": "1024x816",
+  "source": "https://images.nasa.gov/details/9903176",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Saturn Apollo Program",
+  "date": "2004-04-15"
+ },
+ {
+  "path": "spacecraft/stages/saturn-v-sivb-cutaway.jpg",
+  "caption": "S-IVB stage cutaway diagram",
+  "size": "1600x1189",
+  "source": "https://images.nasa.gov/details/0100983",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Saturn Apollo Program",
+  "date": "1967-01-01"
+ },
+ {
+  "path": "spacecraft/stages/saturn-v-sivb.jpg",
+  "caption": "S-IVB third stage, aft end",
+  "size": "1600x1245",
+  "source": "https://images.nasa.gov/details/6757813",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Saturn Apollo Program",
+  "date": "1967-01-01"
+ },
+ {
+  "path": "spacecraft/stages/shuttle-external-tank-cutaway.jpg",
+  "caption": "Space Shuttle lightweight external tank cutaway",
+  "size": "1200x831",
+  "source": "https://images.nasa.gov/details/9801795",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Space Shuttle Projects",
+  "date": "1976-01-01"
+ },
+ {
+  "path": "spacecraft/stages/shuttle-external-tank.jpg",
+  "caption": "Space Shuttle external tank in the VAB",
+  "size": "1280x1600",
+  "source": "https://images.nasa.gov/details/8219121",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Space Shuttle Projects",
+  "date": "1981-01-01"
+ },
+ {
+  "path": "spacecraft/stages/sls-core-stage-test-stand.jpg",
+  "caption": "SLS core stage in the B-2 test stand",
+  "size": "1600x1063",
+  "source": "https://images.nasa.gov/details/DSC_7584",
+  "author": "NASA SSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "SLS Core Stage Installed (Flame Trench View)",
+  "date": "2020-07-14"
+ },
+ {
+  "path": "spacecraft/stages/srb-aft-skirt.jpg",
+  "caption": "Solid rocket booster aft skirt and nozzle",
+  "size": "1600x1071",
+  "source": "https://images.nasa.gov/details/KSC-08pd3764",
+  "author": "NASA KSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "KSC-08pd3764",
+  "date": "2008-11-21"
+ },
+ {
+  "path": "spacecraft/stages/srb-segments.jpg",
+  "caption": "Solid rocket booster segments on rail cars",
+  "size": "1600x1071",
+  "source": "https://images.nasa.gov/details/KSC-08pd3763",
+  "author": "NASA KSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "KSC-08pd3763",
+  "date": "2008-11-21"
+ },
+ {
+  "path": "spacecraft/stages/srb-stacking-vab.jpg",
+  "caption": "Booster segment stacking in the VAB",
+  "size": "1600x1067",
+  "source": "https://images.nasa.gov/details/KSC-20180130PH_KLS01_0008",
+  "author": "NASA KSC / NASA/Kim Shiflett",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "SRB Stack Training",
+  "date": "2018-01-30"
+ },
+ {
+  "path": "spacecraft/structures/grid-fin.jpg",
+  "caption": "Grid fin close-up",
+  "size": "1600x1067",
+  "source": "https://images.nasa.gov/details/jsc2024e050142",
+  "author": "NASA JSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "NASA’s SpaceX Crew-9 Commander Zena Cardman",
+  "date": "2024-05-13"
+ },
+ {
+  "path": "spacecraft/structures/iss-radiator.jpg",
+  "caption": "ISS radiator panel",
+  "size": "1600x1054",
+  "source": "https://images.nasa.gov/details/0203030",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "International Space Station (ISS)",
+  "date": "2002-10-10"
+ },
+ {
+  "path": "spacecraft/structures/iss-solar-arrays.jpg",
+  "caption": "ISS with full solar arrays",
+  "size": "1271x1600",
+  "source": "https://images.nasa.gov/details/0100333",
+  "author": "NASA MSFC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "International Space Station (ISS)",
+  "date": "2000-12-01"
+ },
+ {
+  "path": "spacecraft/structures/payload-fairing-closed.jpg",
+  "caption": "Encapsulated payload fairing",
+  "size": "1067x1600",
+  "source": "https://images.nasa.gov/details/KSC-20260824-PH-SER01_0005",
+  "author": "NASA KSC / Sydney Rohde (Rocz)",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Roman Space Telescope Transport from PHSF to LC 39A",
+  "date": "2026-08-24"
+ },
+ {
+  "path": "spacecraft/structures/payload-fairing-halves.jpg",
+  "caption": "Payload fairing halves",
+  "size": "1600x1067",
+  "source": "https://images.nasa.gov/details/PIA15029",
+  "author": "NASA JPL / NASA",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Mars Science Laboratory and Its Payload Fairing",
+  "date": "2011-11-10"
+ },
+ {
+  "path": "spacecraft/structures/solar-array-closeup.jpg",
+  "caption": "Solar array blanket close-up",
+  "size": "1600x1063",
+  "source": "https://images.nasa.gov/details/iss035e013902",
+  "author": "NASA JSC / Chris Hadfield",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "External Survey from Windows in Mini-Research Modules and Pirs Docking Compartment",
+  "date": "2013-04-03"
+ },
+ {
+  "path": "spacecraft/thermal/heat-shield-underside.jpg",
+  "caption": "Heat shield inspection",
+  "size": "1600x1064",
+  "source": "https://images.nasa.gov/details/MSFC-1500551",
+  "author": "NASA MSFC / CHARLES BEASON",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Orion Heat Shield Testing",
+  "date": "2015-05-26"
+ },
+ {
+  "path": "spacecraft/thermal/mercury-heatshield-arcjet.jpg",
+  "caption": "Capsule heat-shield model in a high-temperature test (reentry heating)",
+  "size": "1600x1280",
+  "source": "https://images.nasa.gov/details/ARC-1962-A-28917-3",
+  "author": "NASA ARC / Joe March",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "ARC-1962-A-28917-3",
+  "date": "1962-03-05"
+ },
+ {
+  "path": "spacecraft/thermal/orbiter-tile-closeup.jpg",
+  "caption": "Single thermal protection tile",
+  "size": "1600x1067",
+  "source": "https://images.nasa.gov/details/KSC-2011-1476",
+  "author": "NASA KSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "KSC-2011-1476",
+  "date": "2011-02-17"
+ },
+ {
+  "path": "spacecraft/thermal/orbiter-tiles-belly.jpg",
+  "caption": "Orbiter belly thermal protection tiles",
+  "size": "1067x1600",
+  "source": "https://images.nasa.gov/details/KSC-2011-1402",
+  "author": "NASA KSC",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "KSC-2011-1402",
+  "date": "2011-02-08"
+ },
+ {
+  "path": "spacecraft/thermal/orion-heat-shield.jpg",
+  "caption": "Orion ablative heat shield",
+  "size": "1600x1064",
+  "source": "https://images.nasa.gov/details/jsc2022e044405",
+  "author": "NASA JSC / EMMETT GIVEN",
+  "license": "Public domain (NASA)",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "nasa_title": "Orion Heat Shield",
+  "date": "2015-03-09"
+ }
+]
